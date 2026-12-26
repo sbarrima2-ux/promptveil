@@ -20,7 +20,7 @@ Copy or download the result. Share copies the demo URL without your input. Proce
 
 ## How it works
 
-English pattern checks can miss sensitive data and flag benign text. Review the output manually.
+Checks common English instructions and masks email and phone patterns. Review the result manually. Rules can miss sensitive information or flag harmless text.
 
 
 
