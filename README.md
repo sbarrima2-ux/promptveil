@@ -6,6 +6,10 @@ Combine a trained text classifier with masking rules. Inspect the payload and ru
 
 **[Open demo ↗](https://sbarrima2-ux.github.io/promptveil/)** · [Sponsor this project](https://github.com/sbarrima2-ux/promptveil/issues/new?title=Sponsorship%20inquiry&body=I%20would%20like%20to%20support%20PromptVeil.%20Please%20reply%20here.) · [Report a problem](https://github.com/sbarrima2-ux/promptveil/issues/new)
 
+**[▶ Watch PromptVeil in 60 seconds](https://sbarrima2-ux.github.io/promptveil/media/overview.mp4)** · [Download MP4](https://github.com/sbarrima2-ux/promptveil/raw/refs/heads/main/media/overview.mp4)
+
+[![Play the narrated one-minute PromptVeil walkthrough](media/overview.jpg)](https://sbarrima2-ux.github.io/promptveil/media/overview.mp4)
+
 ## Classifier + rules
 
 A character trigram classifier compares each message with two centroids fitted to 30 labeled examples. The rule engine runs in parallel. Either can block the payload. Only masked text is returned on an allow decision. The benchmark measures the fraction of six synthetic override prompts that pass the filter and separately counts false blocks on six benign prompts. It does not measure downstream compromise. The English fixtures are too small to establish production safety.
